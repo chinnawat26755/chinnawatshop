@@ -1,9 +1,9 @@
 <?php
-$host = "ep-weathered-sky-a1ial193-pooler.ap-southeast-1.aws.neon.tech";
-$port = "5432";
-$dbname = "neondb";
-$user = "neondb_owner";
-$password = "npg_TXZxbAN8Ms5e";
+$host = "ballast.proxy.rlwy.net";
+$port = "59680";
+$dbname = "railway";
+$user = "postgres";
+$password = "ZZqgTHVzJDfRbpDraMbgDaTwtbzBHURX";
 
 $dsn = "pgsql:host=$host;port=$port;dbname=$dbname;sslmode=require";
 
